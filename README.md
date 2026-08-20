@@ -6,7 +6,7 @@
 🌐 Projet perso : déploiement d'un réseau maillé LoRa (Meshtastic) avec modules LILYGO ESP32.
 📡 Je documente ici mes projets d'apprentissage cybersécurité (Linux, analyse réseau, home lab...).
 ⚡ Envie de découvrir mes actus ? Je poste aussi sur LinkedIn.
-
+               
 
 🧰 Tech Stack
 
