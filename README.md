@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Billel (DanteRoot)</h1>
+<h1 align="center">Bonjour 👋, HAMMADA Billel </h1>
 <h3 align="center">Étudiant en Cybersécurité • Systèmes & Réseaux • Blue Team / SOC</h3>
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=BTS+SIO+SISR+%40+ESICAD+Lab%C3%A8ge;B3+Cybers%C3%A9curit%C3%A9+%40+Ynov+Campus+(2027);Alternant+Cybers%C3%A9curit%C3%A9+%40+Mairie+de+Colomiers;Blue+Team+%2F+SOC+%2F+SIEM+%2F+OSINT+%2F+CTF" alt="Typing SVG" />
