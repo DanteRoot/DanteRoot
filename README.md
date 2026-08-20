@@ -6,6 +6,7 @@
 🌐 Projet perso : déploiement d'un réseau maillé LoRa (Meshtastic) avec modules LILYGO ESP32.
 📡 Je documente ici mes projets d'apprentissage cybersécurité (Linux, analyse réseau, home lab...).
 ⚡ Envie de découvrir mes actus ? Je poste aussi sur LinkedIn.
+
 🧰 Tech Stack
 
 Cybersécurité & Réseaux
@@ -21,12 +22,14 @@ Langages & Scripting
 <p align="left"> <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/-Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" /> <img src="https://img.shields.io/badge/-PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white" /> <img src="https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" /> <img src="https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white" /> <img src="https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" /> <img src="https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" /> </p>
 🚀 Projects
 <p align="center"> <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&pause=900&color=00FF41&center=true&vCenter=true&width=550&lines=Home+Lab+%26+SIEM;R%C3%A9seaux+maill%C3%A9s+%2F+IoT;OSINT+%26+CTF+write-ups;Scripting+%26+Automatisation" alt="Projects Typing SVG" /> </p> <table> <tr> <td width="50%"> <h4>🕸️ Meshtastic — Réseau maillé LoRa</h4> <p>Déploiement et administration d'un réseau maillé longue portée à base de modules LILYGO ESP32 LoRa : conception d'infrastructure autonome, optimisation de la couverture radio, antennes DIY, diagnostic réseau IoT sans fil.</p> <img src="https://img.shields.io/badge/-IoT-orange?style=flat-square" /> <img src="https://img.shields.io/badge/-LoRa-blueviolet?style=flat-square" /> <img src="https://img.shields.io/badge/-Networking-informational?style=flat-square" /> </td> <td width="50%"> <h4>🚩 CTF BELLATRIX Orion 26</h4> <p>Compétition de cyberdéfense en équipe : investigation numérique et OSINT, analyse technique d'incidents, identification de vecteurs d'attaque, résolution de challenges en contexte de gestion de crise.</p> <img src="https://img.shields.io/badge/-OSINT-critical?style=flat-square" /> <img src="https://img.shields.io/badge/-CTF-red?style=flat-square" /> <img src="https://img.shields.io/badge/-Cyberd%C3%A9fense-black?style=flat-square" /> </td> </tr> <tr> <td width="50%"> <h4>🛡️ SIEM & Honeypot (alternance Mairie de Colomiers)</h4> <p>Déploiement et administration de Wazuh, mise en place d'un honeypot avec collecte de données d'attaque via Tpotce, détection d'intrusions et gestion des alertes en approche Blue Team / SOC.</p> <img src="https://img.shields.io/badge/-Blue%20Team-blue?style=flat-square" /> <img src="https://img.shields.io/badge/-SIEM-0057B8?style=flat-square" /> <img src="https://img.shields.io/badge/-Honeypot-darkred?style=flat-square" /> </td> <td width="50%"> <h4>➕ D'autres projets arrivent bientôt</h4> <p>Retrouve plus de projets détaillés sur mon <a href="https://www.linkedin.com/in/billelhammada" target="_blank">LinkedIn</a> — je documente progressivement chacun d'eux ici au fur et à mesure (write-ups, code, README dédiés).</p> <img src="https://img.shields.io/badge/-En%20cours-yellow?style=flat-square" /> </td> </tr> </table>
+
 📜 Certifications
+
 🏅 Ethical Hacker — Cisco (03/2025)
 🏅 Linux Unhatched — Cisco (04/2025)
 🏅 Manage Security Risk — Google (10/2025)
 🏅 Networks and Network Security — Google (11/2025)
-📊 GitHub Stats
-<p align="center"> <img height="165" src="https://github-readme-stats.vercel.app/api?username=DanteRoot&show_icons=true&theme=radical&hide_border=true" /> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DanteRoot&layout=compact&theme=radical&hide_border=true" /> </p> <p align="center"> <img src="https://github-readme-streak-stats.herokuapp.com/?user=DanteRoot&theme=radical&hide_border=true" alt="streak stats" /> </p> <p align="center"> <img src="https://github-readme-activity-graph.vercel.app/graph?username=DanteRoot&theme=redical&hide_border=true" alt="activity graph" /> </p>
+
+
 🌐 Me contacter
 <p align="left"> <a href="https://www.linkedin.com/in/billelhammada" target="_blank"> <img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /> </a> <a href="mailto:billel.hammada.pro@gmail.com"> <img src="https://img.shields.io/badge/-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /> </a> </p> <p align="center"> <i>"On ne protège bien que ce que l'on comprend vraiment."</i> </p>
