@@ -9,7 +9,7 @@
 
 ### 🧑‍💻 À propos de moi
 
-- 🎓 En 2ᵉ année de **BTS SIO SISR** (ESICAD Labège), je poursuis en **B3 Cybersécurité** dès septembre 2027 (école en cours de finalisation).
+- 🎓 En 2ᵉ année de **BTS SIO SISR** (ESICAD Labège), je poursuis en **B3 Cybersécurité** dès septembre 2027.
 - 🛡️ Alternant Cybersécurité / Systèmes Réseaux à la **Mairie de Colomiers** — SIEM, honeypot, détection d'intrusion, administration Windows Server & Linux.
 - 🔎 Passionné par le **Blue Team**, l'**OSINT**, le **pentest** et les **CTF** (participant CTF BELLATRIX Orion 26).
 - 🌐 Projet perso : déploiement d'un réseau maillé LoRa (**Meshtastic**) avec modules LILYGO ESP32.
